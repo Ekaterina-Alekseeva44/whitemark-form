@@ -1,0 +1,23 @@
+/* Global */
+/* ------------------------------------ */
+@import "global/fonts.css";
+@import "global/reboot.css";
+@import "global/container.css";
+@import "global/visually-hidden.css";
+
+/* Blocks */
+/* ------------------------------------ */
+@import "blocks/header.css";
+@import "blocks/animation.css";
+@import "blocks/footer.css";
+@import "blocks/socials.css";
+@import "blocks/survey.css";
+@import "blocks/product-form.css";
+@import "blocks/custom-checkbox.css";
+@import "blocks/product-card.css";
+@import "blocks/custom-checkbox.css";
+@import "blocks/custom-radio.css";
+@import "blocks/custom-input.css";
+@import "blocks/custom-textarea.css";
+
+

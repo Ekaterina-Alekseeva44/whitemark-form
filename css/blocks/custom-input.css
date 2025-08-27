@@ -1,0 +1,61 @@
+.custom-input__field {
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #FFFFFF;
+    border: none;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    font-family: inherit;
+    padding: 16px;
+    display: flex;
+    align-items: start;
+    width: 100%;
+    border: none;
+    min-height: 56px;
+}
+
+.custom-input__field:hover+.custom-input__icon {
+    color: #87F29A;
+}
+
+.custom-input__field:focus-visible+.custom-input__icon {
+    color: #87F29A;
+}
+
+.custom-input--error .custom-input__field+.custom-input__icon {
+    color: #FF7575;
+}
+
+.custom-input:hover .custom-input__field {
+    background-color: rgba(111, 181, 130, 0.15);
+}
+
+.custom-input:hover .custom-input__field {
+    background-color: rgba(111, 181, 130, 0.15);
+}
+
+.custom-input--error .custom-input__field {
+    background-color: rgba(255, 117, 117, 0.15);
+}
+
+.custom-input__field::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.custom-input__icon {
+    color: #FFFFFFCC;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    position: absolute;
+}
+
+.custom-input {
+    position: relative;
+}
+
+.custom-input--icon .custom-input__field {
+    padding: 16px 16px 16px 52px;
+}

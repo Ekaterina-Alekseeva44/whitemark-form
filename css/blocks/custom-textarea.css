@@ -1,0 +1,53 @@
+.custom-textarea--error .custom-textarea__field {
+    background-color: rgba(255, 117, 117, 0.15);
+}
+
+.custom-textarea__field {
+    width: 100%;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #FFFFFF;
+    border: none;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    font-family: inherit;
+    padding: 16px;
+    border: none;
+    min-height: 128px;
+    resize: none;
+}
+
+.custom-textarea--icon .custom-textarea__field {
+    padding: 16px 16px 16px 52px;
+}
+
+.custom-textarea::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.custom-textarea:hover .custom-textarea__field {
+    background-color: rgba(111, 181, 130, 0.15);
+}
+
+.custom-textarea:focus-visible .custom-textarea__field {
+    background-color: rgba(111, 181, 130, 0.15);
+}
+
+.custom-textarea__icon {
+    color: #FFFFFFCC;
+    left: 16px;
+    top: 30px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    position: absolute;
+}
+
+
+.custom-textarea {
+    position: relative;
+}
+
+.custom-textarea--error .custom-textarea__field +.custom-textarea__icon {
+    color:#FF7575;
+}

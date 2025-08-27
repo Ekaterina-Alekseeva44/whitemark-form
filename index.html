@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Опрос - БЕСIT</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__anim">
+        <span class="header__green"></span>
+        <div class="header__picture">
+          <div class="header__image-big">
+            <img class="header__img" src="images/devil.png" width="320"
+              height="320" alt="Изображение фиолетового монстрика">
+          </div>
+        </div>
+        <div class="header__cubes">
+          <span class="header__cube"></span>
+          <span class="header__cube"></span>
+          <span class="header__cube"></span>
+          <span class="header__cube"></span>
+        </div>
+      </div>
+      <div class="header__wrapper">
+        <div class="container">
+          <div class="header__text">
+            <div class="header__title-wrap">
+              <p class="header__title"><span
+                  class="header__title-accent">Бес</span>it</p>
+            </div>
+            <div class="header__desc-wrap">
+              <p class="header__description">А теперь подберем для тебя
+                подходящий антистрессовый продукт</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="header__burger" aria-label="Переключаетель меню">
+          <svg class="header__burger-icon" width="40" height="40"
+            aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-burger"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <h1 class="visually-hidden">Антистрессовый продукт для программистов</h1>
+      <!-- Форма опроса -->
+      <section class="product">
+
+        <form action="#" class="product-form" method="POST">
+          <div class="product-form__wrapper-question">
+            <div class="container">
+              <fieldset class="product-form__group">
+                <legend class="product-form__group-name">
+                  <span class="product-form__number">1</span>
+                  Ответь на&nbsp;простые вопросы</legend>
+
+                <ul class="product-form__list">
+                  <li class="product-form__item product-form__item--xl">
+                    <p class="product-form__tittle">Когда по&nbsp;вашей задаче
+                      наступает дедлайн, а&nbsp;у&nbsp;вас ничего
+                      не&nbsp;готово. Вы..</p>
+                    <div class="product-form__checkbox-wrapper">
+                      <div class="custom-checkbox">
+                        <input type="checkbox"
+                          class="custom-checkbox__field visually-hidden"
+                          id="checkbox-catch" name="deadline" value="catch" checked>
+                        <label for="checkbox-catch" class="custom-checkbox__label">
+                          <svg class="custom-checkbox__icon" width="17"
+                            height="15" aria-hidden="true">
+                            <use
+                              xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                          <span class="custom-checkbox__label-text">
+                            Cтараетесь наверстать упущенное
+                          </span>
+                        </label>
+                      </div>
+
+                      <div class="custom-checkbox">
+                        <input type="checkbox"
+                          class="custom-checkbox__field visually-hidden"
+                          id="checkbox-help" name="deadline" value="help">
+                        <label for="checkbox-help" class="custom-checkbox__label">
+                          <svg class="custom-checkbox__icon" width="17"
+                            height="15" aria-hidden="true">
+                            <use
+                              xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                          <span class="custom-checkbox__label-text">
+                            Звоните своей бабуле и&nbsp;просите о&nbsp;помощи
+                          </span>
+                        </label>
+                      </div>
+
+                      <div class="custom-checkbox">
+                        <input type="checkbox"
+                          class="custom-checkbox__field visually-hidden"
+                          id="checkbox-distract" name="deadline" value="distract">
+                        <label for="checkbox-distract" class="custom-checkbox__label">
+                          <svg class="custom-checkbox__icon" width="17"
+                            height="15" aria-hidden="true">
+                            <use
+                              xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                          <span class="custom-checkbox__label-text">
+                            Отвлекаете менеджера мемами
+                          </span>
+                        </label>
+                      </div>
+
+                      <div class="custom-checkbox">
+                        <input type="checkbox"
+                          class="custom-checkbox__field visually-hidden"
+                          id="checkbox-open" name="deadline" value="open">
+                        <label for="checkbox-open" class="custom-checkbox__label">
+                          <svg class="custom-checkbox__icon" width="17"
+                            height="15" aria-hidden="true">
+                            <use
+                              xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                          <span class="custom-checkbox__label-text">
+                            Впервые открываете&nbsp;ТЗ
+                          </span>
+                        </label>
+                      </div>
+                    </div>
+                  </li>
+
+                  <li class="product-form__item">
+                    <p class="product-form__tittle">Удается ли Вам
+                      выспаться?</p>
+                    <div
+                      class="product-form__checkbox-wrapper product-form__checkbox-wrapper--sprice">
+                      <div class="custom-radio">
+                        <input type="radio"
+                          class="custom-radio__field visually-hidden"
+                          id="radio-where" name="sleep" value="where" checked>
+                        <label for="radio-where" class="custom-radio__label">
+                          <span class="custom-radio__text">
+                            Куда высыпаться?
+                          </span>
+                        </label>
+                      </div>
+
+                      <div class="custom-radio">
+                        <input type="radio"
+                          class="custom-radio__field visually-hidden"
+                          id="radio-what" name="sleep" value="what">
+                        <label for="radio-what" class="custom-radio__label">
+                          <span class="custom-radio__text">
+                            Что такое высыпаться?
+                          </span>
+                        </label>
+                      </div>
+
+                      <div class="custom-radio">
+                        <input type="radio"
+                          class="custom-radio__field visually-hidden"
+                          id="radio-may" name="sleep" value="may">
+                        <label for="radio-may" class="custom-radio__label">
+                          <span class="custom-radio__text">
+                            А&nbsp;что, можно высыпаться?
+                          </span>
+                        </label>
+                      </div>
+
+                      <div class="custom-radio">
+                        <input type="radio"
+                          class="custom-radio__field visually-hidden"
+                          id="radio-like-sleep" name="sleep" value="like-sleep">
+                        <label for="radio-like-sleep" class="custom-radio__label">
+                          <span class="custom-radio__text">
+                            Я&nbsp;люблю высыпаться
+                          </span>
+                        </label>
+                      </div>
+                    </div>
+                  </li>
+
+                  <li class="product-form__item">
+
+                    <p class="product-form__tittle">Какой баг вы&nbsp;считаете
+                      самым полезным?</p>
+                    <div
+                      class="product-form__checkbox-wrapper product-form__checkbox-wrapper--sprice">
+                      <div class="custom-radio">
+                        <input type="radio"
+                          class="custom-radio__field visually-hidden"
+                          id="radio-found-tester" name="bug" value="found-tester" checked>
+                        <label for="radio-found-tester" class="custom-radio__label">
+                          <span class="custom-radio__text">
+                            Найденный тестировщиком
+                          </span>
+                        </label>
+                      </div>
+
+                      <div class="custom-radio">
+                        <input type="radio"
+                          class="custom-radio__field visually-hidden"
+                          id="radio-undiscovered" name="bug" value="undiscovered-tester">
+                        <label for="radio-undiscovered" class="custom-radio__label">
+                          <span class="custom-radio__text">
+                            Ненайденный тестировщиком
+                          </span>
+                        </label>
+                      </div>
+
+                      <div class="custom-radio">
+                        <input type="radio"
+                          class="custom-radio__field visually-hidden"
+                          id="radio-client" name="bug" value="client">
+                        <label for="radio-client" class="custom-radio__label">
+                          <span class="custom-radio__text">
+                            Найденный клиентом, но&nbsp;не&nbsp;тестировщиком
+                          </span>
+                        </label>
+                      </div>
+
+                      <div class="custom-radio">
+                        <input type="radio"
+                          class="custom-radio__field visually-hidden"
+                          id="radio-found" name="bug" value="found-you">
+                        <label for="radio-found" class="custom-radio__label">
+                          <span class="custom-radio__text">
+                            Найденный вами, но&nbsp;ненайденный никем больше:
+                            раз никто не&nbsp;нашел, значит править не&nbsp;надо
+                          </span>
+                        </label>
+                      </div>
+                    </div>
+                  </li>
+
+                  <li class="product-form__item product-form__item--xl">
+                    <p class="product-form__tittle">Какие
+                      &laquo;физические&raquo; упражнения
+                      вы&nbsp;предпочитаете?</p>
+                    <div class="product-form__checkbox-wrapper ">
+                      <div class="custom-checkbox">
+                        <input type="checkbox"
+                          class="custom-checkbox__field visually-hidden"
+                          id="checkbox-eyes" name="exercises" value="eyes" checked>
+                        <label for="checkbox-eyes" class="custom-checkbox__label">
+                          <svg class="custom-checkbox__icon" width="17"
+                            height="15" aria-hidden="true">
+                            <use
+                              xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                          <span class="custom-checkbox__label-text">
+                            Разминку для глаз: отловить баг, который никак не
+                            удается поймать
+                          </span>
+                        </label>
+                      </div>
+                      <div class="custom-checkbox">
+                        <input type="checkbox"
+                          class="custom-checkbox__field visually-hidden"
+                          id="checkbox-language" name="exercises" value="
+                          language">
+                        <label for="checkbox-language" class="custom-checkbox__label">
+                          <svg class="custom-checkbox__icon" width="17"
+                            height="15" aria-hidden="true">
+                            <use
+                              xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                          <span class="custom-checkbox__label-text">
+                            Разминку для языка: объяснить менеджеру, что баг от
+                            клиента на самом деле не баг, а фича
+                          </span>
+                        </label>
+                      </div>
+                      <div class="custom-checkbox">
+                        <input type="checkbox"
+                          class="custom-checkbox__field visually-hidden"
+                          id="checkbox-fingers" name="exercises" value="fingers">
+                        <label for="checkbox-fingers" class="custom-checkbox__label">
+                          <svg class="custom-checkbox__icon" width="17"
+                            height="15" aria-hidden="true">
+                            <use
+                              xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                          <span class="custom-checkbox__label-text">
+                            Разминку для пальчиков: написать за час весь код,
+                            который надо было написать за три дня
+                          </span>
+                        </label>
+                      </div>
+                      <div class="custom-checkbox">
+                        <input type="checkbox"
+                          class="custom-checkbox__field visually-hidden"
+                          id="checkbox-intellect" name="exercises" value="intellect">
+                        <label for="checkbox-intellect" class="custom-checkbox__label">
+                          <svg class="custom-checkbox__icon" width="17"
+                            height="15" aria-hidden="true">
+                            <use
+                              xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                          <span class="custom-checkbox__label-text">
+                            Разминка для ума: почему этот код работает, если он
+                            не должен работать, а этот код не работает, если он
+                            должен работать?
+                          </span>
+                        </label>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </fieldset>
+            </div>
+            <svg class="product-form__icon-triangle" width="72"
+              height="32" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#icon-triangle"></use>
+            </svg>
+          </div>
+
+          <!-- Вторая форма-->
+
+          <div class="product-form__wrapper-list">
+            <div class="container">
+              <fieldset class="product-form__group">
+                <legend
+                  class="product-form__group-name product-form__group-name--color">
+                  <span class="product-form__number">2</span>
+                  Изучи получившейся пакет
+                </legend>
+                <ul class="product-form__tariff-list">
+                  <li class="product-form__tariff-item">
+                    <div class="product-card product-card--active">
+                      <img class="product-card__img"
+                        src="images/smile.junior.png" alt="Смайлик" width="382"
+                        height="248">
+                      <div class="product-card__wrapper-tariff">
+                        <h2 class="product-card__text">Не<span
+                            class="product-card__text-letter">бес</span>ит
+                          Junior</h2>
+                        <p class="product-card__description">Идеальный вариант
+                          чтобы успокоиться, стать увереннее и&nbsp;организовать
+                          все что не&nbsp;организовано</p>
+                        <ul class="product-card__list">
+                          <li class="product-card__item">
+                            <span class="product-card__procent">+99%</span>
+                            <span
+                              class="product-card__text-procent">к&nbsp;спокойствию</span>
+                          </li>
+                          <li class="product-card__item">
+                            <span class="product-card__procent">+3</span>
+                            <span class="product-card__text-procent">степени
+                              уверенности</span>
+                          </li>
+                          <li class="product-card__item">
+                            <span class="product-card__procent">+7</span>
+                            <span class="product-card__text-procent">уровней
+                              организованности</span>
+                          </li>
+                        </ul>
+                        <button class="product-card__btn"
+                          type="button">Посмотреть детали</button>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="product-form__tariff-item">
+                    <div
+                      class="product-card product-card--active product-card--middle">
+                      <img class="product-card__img"
+                        src="images/smile.middle.png" alt="Смайлик" width="382"
+                        height="248">
+                      <div class="product-card__wrapper-tariff">
+                        <h2 class="product-card__text">Не<span
+                            class="product-card__text-letter">бес</span>ит
+                          Middle</h2>
+                        <p class="product-card__description">Инициатива
+                          не&nbsp;заставит себя ждать, социальная
+                          привлекательность возрастет до&nbsp;небес,
+                          а&nbsp;задачи наполнятся творчеством</p>
+                        <ul class="product-card__list">
+                          <li class="product-card__item">
+                            <span class="product-card__procent">+150%</span>
+                            <span
+                              class="product-card__text-procent">к&nbsp;инициативности</span>
+                          </li>
+                          <li class="product-card__item">
+                            <span class="product-card__procent">+10</span>
+                            <span class="product-card__text-procent">уровней
+                              социальной привлекательности</span>
+                          </li>
+                          <li class="product-card__item">
+                            <span class="product-card__procent">+1</span>
+                            <span class="product-card__text-procent">посещение
+                              творческой музы</span>
+                          </li>
+                        </ul>
+                        <button class="product-card__btn"
+                          type="button">Посмотреть детали</button>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="product-form__tariff-item">
+                    <div
+                      class="product-card product-card--senior product-card--active">
+                      <img class="product-card__img"
+                        src="images/smile.senior.png" alt="Смайлик" width="382"
+                        height="248">
+                      <div class="product-card__wrapper-tariff">
+                        <h2 class="product-card__text">Не<span
+                            class="product-card__text-letter">бес</span>ит
+                          Senior</h2>
+                        <p class="product-card__description">Для тех кто хочет
+                          вырваться на&nbsp;новый уровень. Повышаем
+                          авторитетность, качаем дипломатию и&nbsp;заряжаем
+                          на&nbsp;успех.</p>
+                        <ul class="product-card__list">
+                          <li class="product-card__item">
+                            <span class="product-card__procent">+33%</span>
+                            <span
+                              class="product-card__text-procent">к&nbsp;авторитетности</span>
+                          </li>
+                          <li class="product-card__item">
+                            <span class="product-card__procent">+5</span>
+                            <span class="product-card__text-procent">уровней
+                              дипломатии</span>
+                          </li>
+                          <li class="product-card__item">
+                            <span class="product-card__procent">+100</span>
+                            <span class="product-card__text-procent">зарядов
+                              успех</span>
+                          </li>
+                        </ul>
+                        <button class="product-card__btn"
+                          type="button">Посмотреть детали</button>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </fieldset>
+            </div>
+          </div>
+
+          <!-- Третья форма-->
+          <div class="product-form__wrapper-delivery">
+            <div class="container">
+              <fieldset class="product-form__group">
+                <legend class="product-form__group-name">
+                  <span class="product-form__number">3</span>
+                  Укажи куда доставить</legend>
+                <div class="product-form__wrapper-custom">
+                  <ul class="product-form__wrapper-delivery-list">
+                    <li class="product-form__wrapper-delivery-item">
+                      <div
+                        class="custom-input custom-input--icon custom-input--error">
+                        <input type="text" class="custom-input__field"
+                          name="userName" placeholder="Имя" id="user-name" required>
+                        <svg class="custom-input__icon" width="24" height="24"
+                          aria-hidden="true">
+                          <use
+                            xlink:href="images/sprite.svg#icon-mail-input"></use>
+                        </svg>
+                      </div>
+                    </li>
+                    <li
+                      class="product-form__wrapper-delivery-item product-form__wrapper-delivery-item--phone">
+                      <div
+                        class="custom-input custom-input--icon custom-input--error">
+                        <input type="text" class="custom-input__field"
+                          name="phone" placeholder="Телефон" id="user-phone" required>
+                        <svg class="custom-input__icon" width="18" height="18"
+                          aria-hidden="true">
+                          <use
+                            xlink:href="images/sprite.svg#icon-phone-input"></use>
+                        </svg>
+                      </div>
+                    </li>
+                    <li
+                      class="product-form__wrapper-delivery-item product-form__wrapper-delivery-item--comment">
+                      <div
+                        class="custom-textarea custom-textarea--icon custom-textarea--error">
+                        <textarea name="comment"
+                          class="custom-textarea__field" id="user-comment"
+                          placeholder="Комментарий" ></textarea>
+                        <svg class="custom-textarea__icon" width="20"
+                          height="20" aria-hidden="true">
+                          <use
+                            xlink:href="images/sprite.svg#icon-comment-textarea"></use>
+                        </svg>
+
+                      </div>
+                    </li>
+                  </ul>
+                  <button class="product-form__btn-comment"
+                    type="submit">Оформить</button>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Подвал мы тоже сверстали, извините 😉 -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <div class="footer__inner-info">
+            <a class="footer__logo-link" href="#"
+              aria-label="Переход на главную страницу">
+              <svg class="footer__logo" width="145" height="40"
+                aria-hidden="true">
+                <use xlink:href="images/sprite.svg#logo"></use>
+              </svg>
+            </a>
+            <div class="footer__copyright">
+              <svg class="footer__copyright-icon" width="24" height="24"
+                aria-hidden="true">
+                <use xlink:href="images/sprite.svg#icon-copy"></use>
+              </svg>
+              <span class="footer__copyright-text">Все права защищены
+                и&nbsp;принадлежат народу</span>
+            </div>
+          </div>
+          <ul class="socials">
+            <li class="socials__item">
+              <a class="socials__link" href="#" aria-label="Ссылка на ВК">
+                <svg class="socials__icon" width="19" height="11"
+                  aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-vk"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="socials__item">
+              <a class="socials__link" href="#" aria-label="Ссылка на Ютуб">
+                <svg class="socials__icon" width="16" height="12"
+                  aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-youtube"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="socials__item">
+              <a class="socials__link" href="#" aria-label="Ссылка на ОК">
+                <svg class="socials__icon" width="12" height="19"
+                  aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-ok"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="socials__item">
+              <a class="socials__link" href="#" aria-label="Ссылка на Телеграм">
+                <svg class="socials__icon" width="17" height="15"
+                  aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-tg"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+.custom-radio__field:checked+.custom-radio__label::after {
+    display: block;
+}
+
+.custom-checkbox__field:checked+.custom-checkbox__label .custom-checkbox__icon {
+    display: block;
+}
+
+.custom-radio__field:checked+.custom-radio__label::after {
+    color: rgba(135, 242, 154, 1);
+}
+
+.custom-radio__field:checked+label {
+    color: rgba(135, 242, 154, 1);
+}
+
+.custom-radio__field:checked+.custom-radio__label::before {
+    background-color: rgba(135, 242, 154, 1);
+}
+
+
+.custom-radio__field:focus-visible {
+    background-color: rgba(135, 242, 154, 1);
+}
+
+
+.custom-radio__field:hover+.custom-radio__label .custom-radio__text{
+    color: rgba(135, 242, 154, 1);
+}
+
+.custom-radio__field:focus-visible+.custom-radio__label .custom-radio__text{
+    color: rgba(135, 242, 154, 1);
+}
+
+.custom-radio__field {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.custom-radio::before:hover {
+    color: rgba(135, 242, 154, 1);
+}
+
+.custom-radio:active::before {
+    background-color: rgba(135, 242, 154, 1);
+}
+
+.custom-radio {
+    position: relative;
+    display: flex;
+    cursor: pointer;
+}
+
+.custom-radio__text {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 32px;
+    color: rgba(255, 255, 255, 0.8);
+    user-select: none;
+}
+
+.custom-radio__label {
+    padding-left: 48px;
+    cursor: pointer;
+}
+
+.custom-radio__label::before {
+    content: "";
+    height: 30px;
+    width: 30px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+    position: absolute;
+    top: 0;
+    left: 0px;
+    bottom: 0;
+    border-radius: 50%;
+}
+
+.custom-radio__label::after {
+    content: "";
+    height: 12px;
+    width: 12px;
+    background-color: rgba(0, 0, 0, 1);
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+    left: 9px;
+    bottom: 0;
+    transform: translateY(-50%);
+    display: none;
+}
+
